@@ -1,0 +1,116 @@
+# Project manifest for the Build Standard for LLMs v1.2.0.
+standard: "1.2.0"
+name: "CQM2"
+description: "Cosmogonic Quantum Mechalogodrom 2: standalone native C++20/OpenGL/Jolt workstation and TypeScript/Bun/WASM universal browser observatory for artificial life and quantum-inspired models"
+owner: "Alexander Stephen Donahue"
+year: "2026"
+project_type: web-app
+stack: [node, c-cpp, rust, other]
+flags:
+  public: true
+  package: true
+  visual: true
+  ui: true
+  native: true
+  ai: false
+  personal_data: false
+  service: true
+  deployed: true
+  api: true
+  perf: true
+  concurrent: true
+  numeric: true
+  experimental: true
+  ml: false
+  formal: false
+items:
+  A01: {status: done}  # README.md with one-line purpose
+  A02: {status: done}  # Badge ribbon in README.md
+  A03: {status: done}  # Clean-clone quickstart verified in CI
+  A04: {status: done}  # Usage examples in README.md and docs/RUNBOOK.md
+  A05: {status: partial, note: "Live GitHub Pages demo deployed; static media optional."}
+  A06: {status: partial, note: "LICENSE present (Cosmogonic Non-Commercial); original copyright holder line awaits owner decision."}
+  A07: {status: done}  # CHANGELOG.md
+  A08: {status: done}  # VERSION (5.0.0) synced with package.json, CHANGELOG.md, tag v5.0.0
+  A09: {status: done, evidence: "bun run test passes 39/39 tests (3,576 assertions)."}
+  A10: {status: done}  # .github/workflows/ci.yml
+  A11: {status: done}  # .github/workflows/release.yml
+  A12: {status: done}  # .gitignore
+  A13: {status: partial, note: ".gitattributes present; .editorconfig optional."}
+  A14: {status: done}  # .github/CONTRIBUTING.md
+  A15: {status: done}  # .github/CODE_OF_CONDUCT.md
+  A16: {status: done}  # .github/SECURITY.md
+  A17: {status: partial, note: "Support routing documented in README.md and .github/CONTRIBUTING.md."}
+  A18: {status: done}  # .github/ISSUE_TEMPLATE/
+  A19: {status: done}  # GitHub About description, website, topics
+  A20: {status: done}  # docs/ indexed by docs/INDEX.md
+  A21: {status: done}  # docs/decisions/0001..0004
+  A22: {status: done}  # CITATION.cff
+  A23: {status: done}  # main branch history and updated author identity
+  A24: {status: done}  # scripts/lint.ts secret scan and .gitignore hygiene
+  A25: {status: partial, note: "Ubuntu CI runs TS/Bun suite; Windows native build is local."}
+  A26: {status: todo}
+  A27: {status: done}  # .github/workflows/pages.yml -> https://0thernes.github.io/CQM2/
+  A28: {status: done}  # package.json + Cargo.toml + zig/build.zig
+  A29: {status: partial, note: "Roadmap documented in docs/SUMMARY.md."}
+  A30: {status: partial}
+  A31: {status: done}  # bun run check / package.json scripts
+  A32: {status: done}  # AGENTS.md, CLAUDE.md, GEMINI.md, .cursor/rules/build-standard.mdc, llms.txt
+  A33: {status: done}  # .env.example + README.md configuration table
+  A34: {status: done}  # Health/metrics endpoints verified by bun run smoke
+  A35: {status: done}  # SQLite migrations + backup/restore drill in docs/RUNBOOK.md
+  A36: {status: done}  # Automated GitHub Pages deploy
+  A37: {status: done}  # docs/BUDGETS.md
+  A38: {status: done}  # .github/ACCESSIBILITY.md WCAG 2.2 AA
+  A39: {status: done}  # docs/THIRD-PARTY-NOTICES.md + docs/NOTICE.md
+  A40: {status: n/a, note: "Offline deterministic simulation with zero mandatory runtime AI API calls."}
+  A41: {status: partial}
+  A42: {status: done}
+  A43: {status: partial}
+  A44: {status: done}  # docs/GLOSSARY.md
+  A45: {status: n/a, note: "Zero personal data collected (docs/NOTICE.md)."}
+  B01: {status: done}  # Reproducible Bun clean-clone build
+  B02: {status: done}  # bun.lock + pinned engines
+  B03: {status: done}  # Deterministic SplitMix64/Mulberry32 substream tests
+  B04: {status: done}  # CLAIMS.md
+  B05: {status: done}  # All claims in CLAIMS.md mapped to executable checks
+  B06: {status: done}  # Negative/refusal/security tests in tests/exporters-security-server.test.ts
+  B07: {status: done}  # Regression tests across tests/*.test.ts
+  B08: {status: partial}
+  B09: {status: done}  # docs/openapi.json + server contract tests
+  B10: {status: partial}
+  B11: {status: done}  # tests/native-tri-engine-parity.test.ts
+  B12: {status: done}  # TypeScript reference oracle vs Zig/native kernels
+  B13: {status: todo}
+  B14: {status: partial}
+  B15: {status: todo}
+  B16: {status: partial}
+  B17: {status: done}  # bun run lint + CodeQL
+  B18: {status: done}  # bun run typecheck (strict TypeScript 5.9)
+  B19: {status: partial}
+  B20: {status: done}  # First-Law <1e-12 & unitarity conservation tests
+  B21: {status: done}  # DB outage / rate-limit / malformed input tests
+  B22: {status: n/a, note: "Simulation workstation (formal: false)."}
+  B23: {status: n/a, note: "Single-node local server."}
+  B24: {status: n/a, note: "Polyglot TS/C++/Zig/Rust/Go stack."}
+  B25: {status: todo}
+  B26: {status: done}  # docs/BUDGETS.md
+  B27: {status: partial}
+  B28: {status: done}  # Seeded 12-benchmark causal lesion suite
+  B29: {status: done}  # Welch t / Cohen d tests in tests/asmodenius-glitchling-pantheon.test.ts
+  B30: {status: done}  # Cohen d effect-size assertions
+  B31: {status: partial}
+  B32: {status: todo}
+  B33: {status: n/a, note: "No ML model training (ml: false)."}
+  B34: {status: n/a, note: "No generative LLM calls in CI tests (ai: false)."}
+  B35: {status: done}  # scripts/lint.ts secret scan + .github/workflows/codeql.yml
+  B36: {status: done}  # docs/RISKS.md
+  B37: {status: done}  # scripts/release-bundle.ts SHA256SUMS + SBOM
+  B38: {status: partial}
+  B39: {status: n/a, note: "No external datasets published."}
+  B40: {status: done}  # CHANGELOG.md + docs/INCIDENTS.md
+  B41: {status: done}  # LIMITATIONS.md
+  B42: {status: done}  # CLAIMS.md refutation criteria
+  B43: {status: done}  # REPLICATION.md
+  B44: {status: partial, note: "Author self-replication logged; third-party replication invited."}
+  B45: {status: done}  # docs/REPORT.md self-assessment + 2026-11-27 privacy/legal hygiene pass

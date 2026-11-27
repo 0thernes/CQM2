@@ -1176,7 +1176,7 @@ CQM2_TS_API float cqm2_glyph_brain_batch_step(
 }
 
 /**
- * 11. Asmodensius-v40 272-Neuron Spiking CNS/ENS Connectome Kernel
+ * 11. Asmodenius (Internal TypeScript Reference Prototype) 272-Neuron Spiking CNS/ENS Connectome Kernel
  *   - [0..159]  : 160 Cortical LIF + Somatic [Ca2+] Trace Neurons
  *   - [160..191]: 32 Basal Ganglia Striatal D1 (Go) / D2 (No-Go) Action-Selection Neurons
  *   - [192..271]: 80 Enteric Nervous System (ENS) Gut-Vagal Slow-Wave Oscillators

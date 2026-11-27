@@ -5,7 +5,10 @@ type: software
 version: "5.0.0"
 date-released: "2026-11-11"
 authors:
-  - name: "0thernes LLC"
+  - family-names: "Donahue"
+    given-names: "Alexander Stephen"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    affiliation: "Independent Researcher, 0thernes, Spokane, WA, USA"
     website: "https://0thernes.art"
     email: "0_0@0thernes.art"
 repository-code: "https://github.com/0thernes/CQM2"

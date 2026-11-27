@@ -109,7 +109,7 @@ pub extern "C" fn cqm2_rust_audit_metabolic_conservation(
     all_valid
 }
 
-/// Chaos-Entropy-Art-Engine port: Lemire unbiased fast bounded sampling over `[0, bound)`.
+/// Internal entropy-sampling prototype port: Lemire unbiased fast bounded sampling over `[0, bound)`.
 #[inline]
 fn splitmix64_next(state: &mut u64) -> u64 {
     *state = state.wrapping_add(0x9e3779b97f4a7c15);

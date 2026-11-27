@@ -1,5 +1,5 @@
 /**
- * CQM2 Artificial Life Creature #1: `AsmodeniusV42Brain` (GrokBot / Asmodensius-v40 Lineage -> v42.1).
+ * CQM2 Artificial Life Creature #1: `AsmodeniusV42Brain` (internal TypeScript reference prototype lineage -> v42.1).
  * Implements a 14-region recurrent biophysical nervous system + Enteric Nervous System (`ENS`),
  * synthesizing every R21, `LIFE-100`, `NOVEL-100`, and `Consciousness-Researchers-Corpus` organ:
  *   1. Larkum Two-Compartment Basal x Apical NMDA Plateau + Hasani Semi-Implicit `sLTC` (`Zig` SIMD128)

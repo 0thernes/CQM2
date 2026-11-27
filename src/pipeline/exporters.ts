@@ -486,7 +486,7 @@ function buildGltfPayloadParts(creatureName: string, spinePtsXyz?: Float32Array,
     asset: {
       version: '2.0',
       generator: 'CQM2 Polyglot Morphogenesis Exporter v2.2.0',
-      copyright: '2026 0thernes LLC (Cosmogonic Non-Commercial Research & Play)',
+      copyright: '2026 Alexander Stephen Donahue (Independent Researcher, 0thernes, Spokane, WA, USA) (Cosmogonic Non-Commercial Research & Play)',
     },
     scene: 0,
     scenes: [{ name: `${creatureName}_Scene`, nodes: [0] }],

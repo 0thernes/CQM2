@@ -1,10 +1,10 @@
 # Operational Runbook — CQM2 v2.1.0 Local Quad-Silicon Workstation & Static Pages
 
-Right-sized for a 1-person non-commercial research studio (**0thernes LLC**) — zero external cloud lock-in, deterministic builds, and single-command verification and recovery.
+Right-sized for a 1-person non-commercial research studio (**Alexander Stephen Donahue (Independent Researcher, 0thernes, Spokane, WA, USA)**) — zero external cloud lock-in, deterministic builds, and single-command verification and recovery.
 
 ## 1. Approved Inspection Profile (`I-500`)
 
-CQM2 v2.1.0 is inspected and graded under the full honest **8-tag `grade-a-standard` profile**:
+CQM2 v2.1.0 is inspected and graded under the full honest **8-tag internal quality-standard profile**:
 `WEB,API,DB,AI,SIM,NATIVE,AGENT,PUB` (`--no-diligence`, solo non-commercial research scope).
 
 ## 2. Daily Local Operations

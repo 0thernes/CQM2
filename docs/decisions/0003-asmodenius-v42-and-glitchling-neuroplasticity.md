@@ -1,7 +1,7 @@
 # ADR 0003 — Asmodenius v42, Xylos v2, Thaler Creativity & 12-Benchmark Causal Matrix
 
 - **Status**: Accepted (`2026-11-10`, updated for `v2.1.0`)
-- **Context**: Upgrading creature intelligence required uniting the 14-region biophysical nervous system of `Asmodensius-v40` (closing open R21/AINF-H/CQM10/C16R/HOT-3 gaps), the hyperbolic `{7,3}` medusa indicators of `xylos` (`Creature #002`), Stephen Thaler's creativity attractor dynamics, and the congenital fault-recovery mechanisms of `glitchling-jam`.
+- **Context**: Upgrading creature intelligence required uniting the 14-region biophysical nervous system of the internal TypeScript reference prototype (closing open R21/AINF-H/CQM10/C16R/HOT-3 gaps), the hyperbolic `{7,3}` medusa indicators of `xylos` (`Creature #002`), Stephen Thaler's creativity attractor dynamics, and the congenital fault-recovery mechanisms of `glitchling-jam`.
 - **Decision**:
   1. Combine Larkum 2-compartment NMDA coincidence gating + Hasani semi-implicit `sLTC` with closed-form **Frazier Knowledge-Gradient VOI**, multi-channel **HOT-3 CalibHead coherence confidence**, **Briat-Gupta-Khammash Antithetic Integral Control**, **POMC/GLP-1 vagal gut satiety**, and state-cloned non-destructive **TMS Perturbational Complexity (`WAKE`, `NREM_SLOW_WAVE`, `PROPOFOL_ANESTHESIA`)**.
   2. Integrate **Xylos v2 (`src/brains/xylos.ts`)** with all 14 Butlin indicators + non-oracle corollary-discharge reality monitoring, and **Thaler Creativity Engine (`src/brains/thaler-creativity.ts`)** verified against 4 systematic falsification ablations.

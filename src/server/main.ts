@@ -1,7 +1,7 @@
 /**
  * CQM2 v2.2.0 Local Full-Stack Quad-Silicon Workstation Server (`Bun.serve` + WebSocket + 3NF SQLite WAL + Tri-Engine).
  *
- * Security, API & Reliability Hardening (`grade-a-standard` `WEB,API,DB,AI,SIM,NATIVE,AGENT,PUB`):
+ * Security, API & Reliability Hardening (internal 8-tag quality-standard `WEB,API,DB,AI,SIM,NATIVE,AGENT,PUB`):
  *   - `Cross-Origin-Opener-Policy: same-origin` & `Cross-Origin-Embedder-Policy: require-corp` (`SharedArrayBuffer`)
  *   - Strict `Content-Security-Policy` (`default-src 'self'`), `X-Content-Type-Options: nosniff`, `X-Request-Id`
  *   - Versioned `/api/v1/*` + backwards-compatible `/api/*` routing + published OpenAPI 3.1.0 (`/api/v1/openapi.json`)

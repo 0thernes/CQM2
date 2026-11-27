@@ -1,6 +1,6 @@
 # Executive & Technical Summary — Cosmogonic Quantum Mechalogodrom 2 (`CQM2 v5.0.0`)
 
-**Cosmogonic Quantum Mechalogodrom 2 (`CQM2` `v5.0.0`)** is a standalone native C++20 / OpenGL 3.3 / Jolt Physics 5.5 / Dear ImGui / Quad-Silicon Windows x64 workstation (`CQM2.exe`) and universal-browser full-stack observatory for embodied artificial life, compensatory neuroplasticity, symplectic quantum contextuality, and relativistic morphogenesis developed by **0thernes LLC**.
+**Cosmogonic Quantum Mechalogodrom 2 (`CQM2` `v5.0.0`)** is a standalone native C++20 / OpenGL 3.3 / Jolt Physics 5.5 / Dear ImGui / Quad-Silicon Windows x64 workstation (`CQM2.exe`) and universal-browser full-stack observatory for embodied artificial life, compensatory neuroplasticity, symplectic quantum contextuality, and relativistic morphogenesis developed by **Alexander Stephen Donahue (Independent Researcher, 0thernes, Spokane, WA, USA)**.
 
 ## Core Engineering & Scientific Achievements (`v5.0.0`)
 

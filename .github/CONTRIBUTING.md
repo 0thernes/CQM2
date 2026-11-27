@@ -4,7 +4,7 @@ Thank you for exploring **Cosmogonic Quantum Mechalogodrom 2 (`CQM2`)**!
 
 ## Solo-Maintained Non-Commercial Research Mode
 
-`CQM2` is authored and maintained by **0thernes LLC** (`0_0@0thernes.art`) as a coherent, deterministic research workstation under the **Cosmogonic License — Non-Commercial Research & Play** (`LICENSE`).
+`CQM2` is authored and maintained by **Alexander Stephen Donahue (Independent Researcher, 0thernes, Spokane, WA, USA)** (`0_0@0thernes.art`) as a coherent, deterministic research workstation under the **Cosmogonic License — Non-Commercial Research & Play** (`LICENSE`).
 
 - **External Pull Requests**: To preserve strict intellectual property provenance, deterministic seed reproducibility, and single-maintainer architectural coherence, **unsolicited external pull requests are not merged directly**.
 - **Bug Reports & Scientific Issues (Welcome!)**: Reproducible bug reports, numerical edge cases, conservation drift reports, hardware compatibility notes, and benchmark findings are warmly welcomed via [GitHub Issues](https://github.com/0thernes/CQM2/issues) using our structured templates.

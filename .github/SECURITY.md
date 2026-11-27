@@ -18,7 +18,7 @@ Instead, report privately via one of two channels:
 2. **Direct Email**: Send details to `0_0@0thernes.art` with subject `[SECURITY] CQM2: <concise summary>`. Include reproduction steps, affected component (`src/server/`, `src/ui/`, `native/`, `zig/`, etc.), and potential impact.
 
 ### Response Targets
-Because `0thernes LLC` operates as a lean independent research studio, the timelines below are **good-faith operational targets** (not legally binding SLAs):
+Because Alexander Stephen Donahue (Independent Researcher, 0thernes, Spokane, WA, USA) operates as a lean independent research studio, the timelines below are **good-faith operational targets** (not legally binding SLAs):
 - **Initial acknowledgment**: Target within **72 hours**
 - **Triage & severity assessment**: Target within **7 days**
 - **Remediation & coordinated disclosure**: Target within **14 days** for critical/high issues, **30 days** for medium/low issues

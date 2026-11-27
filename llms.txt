@@ -1,0 +1,18 @@
+# CQM2 (Cosmogonic Quantum Mechalogodrom 2)
+
+> Standalone native Windows C++20/OpenGL/Jolt workstation and TypeScript/Bun/WASM universal browser observatory for artificial life, neuroplasticity, and quantum-inspired mathematical models (v5.0.0). Documented to Build Standard for LLMs v1.2.0.
+
+Start with AGENTS.md for rules and verification commands.
+
+## Agent instructions
+
+- [AGENTS.md](AGENTS.md): canonical engineering, determinism, scientific honesty, privacy, and Build Standard rules
+
+## Core ledgers & docs
+
+- [README.md](README.md): purpose, quickstart, architecture, badges, and license
+- [CLAIMS.md](CLAIMS.md): scoped claims ledger mapped to executable commands and refutation criteria
+- [LIMITATIONS.md](LIMITATIONS.md): real-vs-metaphor boundary, hardware/CI scope limits, and owner-controlled legal notes
+- [REPLICATION.md](REPLICATION.md): clean-clone build, test, pages, and repo-check protocol
+- [docs/INDEX.md](docs/INDEX.md): complete catalog of technical documents under docs/
+- [CITATION.cff](CITATION.cff): machine-readable citation metadata

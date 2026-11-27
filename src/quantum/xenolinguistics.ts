@@ -1,6 +1,6 @@
 /**
  * CQM2 v2.1.0 Xenolinguistics, 16-Zooid 2D Product-Code Cormidia, Time-Reversible `RV32IM_Xgloss` VM,
- * Hockett 16-Feature Pragmatics & 4-Stream `Thingmaker` Taxonomy/SVG Engine (`Glossodrom Language Lab` port).
+ * Hockett 16-Feature Pragmatics & 4-Stream `Thingmaker` Taxonomy/SVG Engine (internal xenolinguistics prototype port).
  */
 import { DeterministicRng, hashString64 } from '../core/prng';
 import type { CasteRole } from '../erp/relational-store';

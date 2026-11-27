@@ -2655,7 +2655,7 @@ export class Cqm2WorkstationApp {
         'Explicit Scientific Disclaimer [NOT SENTIENT]: CQM2 organisms (Asmodenius v42, Glitchling, Xylos v2, and all 495+ entities) are deterministic biophysical simulations. They are NOT SENTIENT and experience zero phenomenal awareness or suffering. Metrics such as Casali PCI, Butlin-14, Thaler-9, HOT-3 confidence, and Kuramoto R are strict mathematical indicators (`indicatorOnly: true`).',
       ]),
       el('p', {}, [
-        'IP & Safety Fence: Across the 27-repository Tsotchke ecosystem catalog, `OBLITERATUS` (AGPL-3.0) and all restricted repositories remain permanently quarantined (`fencedQuarantine: true`). Licensed under the 0thernes LLC Non-Commercial Research & Play License.',
+        'IP & Safety Fence: Across the 27-repository Tsotchke ecosystem catalog, `OBLITERATUS` (AGPL-3.0) and all restricted repositories remain permanently quarantined (`fencedQuarantine: true`). Authored by Alexander Stephen Donahue (Independent Researcher, 0thernes, Spokane, WA, USA); licensed under the Cosmogonic Non-Commercial Research & Play License.',
       ]),
       el('div', { className: 'doc-nav' }, [
         el('a', { href: 'docs.html', className: 'btn' }, ['Architecture & ERD Docs']),

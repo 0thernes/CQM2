@@ -24,7 +24,7 @@ Examples of unacceptable behavior include:
 
 ## Enforcement Responsibilities
 
-Project leadership (`0thernes LLC`) is responsible for clarifying and enforcing standards of acceptable behavior and will take appropriate and fair corrective action in response to any behavior deemed inappropriate, threatening, offensive, or harmful.
+Project leadership (Alexander Stephen Donahue (Independent Researcher, 0thernes, Spokane, WA, USA)) is responsible for clarifying and enforcing standards of acceptable behavior and will take appropriate and fair corrective action in response to any behavior deemed inappropriate, threatening, offensive, or harmful.
 
 ## Scope
 

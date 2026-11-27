@@ -23,3 +23,9 @@ Always commit locally and push to `origin/main` only after verifying:
 bun run check
 node scripts/repo-check.mjs .
 ```
+
+## 5. Build Standard v1.2.0 & Privacy Firewall Rules
+- **Canonical Entry Point**: `AGENTS.md` is canonical; `CLAUDE.md`, `GEMINI.md`, `.cursor/rules/build-standard.mdc`, and `llms.txt` point here.
+- **Hard Rules (R1–R8)**: Commit and push straight to `main` (no PRs/feature branches); CI is informational; never fabricate test results or benchmarks; classify findings using the 10 standard classes (`bug`, `error`, `issue`, `problem`, `concern`, `dilemma`, `conflict`, `gap`, `hole`, `blindspot`).
+- **Evidence Ledgers**: Keep [`CLAIMS.md`](CLAIMS.md), [`LIMITATIONS.md`](LIMITATIONS.md), [`REPLICATION.md`](REPLICATION.md), and [`repo.yaml`](repo.yaml) synchronized with real runs.
+- **Privacy Firewall & Legal Hygiene**: Never commit private repository names, secrets, or unformed LLC entity claims into tracked files or commit messages. Credit `Alexander Stephen Donahue (Independent Researcher, 0thernes, Spokane, WA, USA)`. Do not alter `LICENSE` without explicit owner instruction.

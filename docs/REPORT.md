@@ -5,7 +5,7 @@
 - Date: 2026-11-11
 - Profile: WEB, API, DB, AI, SIM, NATIVE, AGENT, PUB
 - Standard: 2.2.0 (catalog 5cc223ef1d1a)
-- Inspector: 0thernes LLC Engineering (2026-11-11)
+- Inspector: Alexander Stephen Donahue (Independent Researcher, 0thernes, Spokane, WA, USA) (2026-11-11)
 - Grade with: inspect.mjs grade <this file> --profile WEB,API,DB,AI,SIM,NATIVE,AGENT,PUB --no-diligence
 
 A self-assessment against the Grade-A MVP Standard. It is not an independent audit or a certification.

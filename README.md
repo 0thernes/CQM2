@@ -165,7 +165,7 @@ Solo-maintained non-commercial research mode; reproducible bug reports are welco
 
 ## Credits
 
-- **Original Architecture & Research**: **0thernes LLC** (`https://0thernes.art`) — *Cosmogonic Quantum Mechalogodrom*, *Asmodenius v42*, *Glitchling*, *Xylos v2*, *Black Hole Simulation Lab*, *Hoggar Bound Lab*, *Contextuality Tensor Lab*, *Voynich-Khôra*, *Glossodrom*, and *Thingmaker*.
+- **Original Architecture & Research**: **Alexander Stephen Donahue (Independent Researcher, 0thernes, Spokane, WA, USA)** (`https://0thernes.art`) — *Cosmogonic Quantum Mechalogodrom*, *Asmodenius v42*, *Glitchling*, *Xylos v2*, *Black Hole Simulation Lab*, *Hoggar Bound Lab*, *Contextuality Tensor Lab*, *Voynich-Khôra*, *Glossodrom*, and *Thingmaker*.
 - **Scientific & Open-Source Foundations**: Permissive MIT/Apache-2.0 algorithms adapted from **Tsotchke / Tsotchke Corporation** (see [docs/THIRD-PARTY-NOTICES.md](docs/THIRD-PARTY-NOTICES.md)), Butlin et al. (2023), Thaler (1994–2026), Larkum (2013), Hasani et al. (2021), Marr-Albus, Frey & Morris (1997), Cahill (1970), Hoggar (1982), Cabello (1996), and Bardeen (1973).
 - **Runtime Libraries & Self-Hosted Fonts**: `three@0.185.1` (MIT), `Inter` & `JetBrains Mono` `.woff2` (SIL Open Font License 1.1).
 
@@ -173,7 +173,7 @@ Solo-maintained non-commercial research mode; reproducible bug reports are welco
 
 ## License
 
-Licensed under the **Cosmogonic License — Non-Commercial Research & Play** (`Copyright (c) 2026 0thernes (0thernes LLC) <0_0@0thernes.art>`). Verbatim identical to CQM v1; see [LICENSE](LICENSE).
+Licensed under the **Cosmogonic License — Non-Commercial Research & Play** authored by Alexander Stephen Donahue (Independent Researcher, 0thernes, Spokane, WA, USA) `<0_0@0thernes.art>` (see root `LICENSE` for original copyright notice pending owner review). Verbatim identical to CQM v1; see [LICENSE](LICENSE).
 
 ---
 
